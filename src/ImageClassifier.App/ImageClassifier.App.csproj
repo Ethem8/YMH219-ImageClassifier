@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <!-- Makinede yalnızca .NET 9/10 çalışma zamanı varsa da açılsın -->
+    <RollForward>Major</RollForward>
+    <RootNamespace>ImageClassifier.App</RootNamespace>
+    <AssemblyName>ImageClassifier.App</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ImageClassifier.Core\ImageClassifier.Core.csproj" />
+  </ItemGroup>
+
+  <!-- Eğitilen model, uygulamanın çıktı klasörüne Model\model.zip olarak kopyalanır. -->
+  <ItemGroup Condition="Exists('..\..\model\model.zip')">
+    <None Include="..\..\model\model.zip" Link="Model\model.zip">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+</Project>
