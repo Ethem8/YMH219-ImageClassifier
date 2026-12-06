@@ -1,0 +1,34 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.34330.188
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ImageClassifier.Core", "src\ImageClassifier.Core\ImageClassifier.Core.csproj", "{C6E8451E-176E-4A41-A848-1695ED7354D4}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ImageClassifier.Trainer", "src\ImageClassifier.Trainer\ImageClassifier.Trainer.csproj", "{94EF061C-3619-4025-A3F0-7560E880AFEE}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ImageClassifier.App", "src\ImageClassifier.App\ImageClassifier.App.csproj", "{ECA773FF-F5A4-4E2F-8756-28D62F592C70}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C6E8451E-176E-4A41-A848-1695ED7354D4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C6E8451E-176E-4A41-A848-1695ED7354D4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C6E8451E-176E-4A41-A848-1695ED7354D4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C6E8451E-176E-4A41-A848-1695ED7354D4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{94EF061C-3619-4025-A3F0-7560E880AFEE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{94EF061C-3619-4025-A3F0-7560E880AFEE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{94EF061C-3619-4025-A3F0-7560E880AFEE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{94EF061C-3619-4025-A3F0-7560E880AFEE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{ECA773FF-F5A4-4E2F-8756-28D62F592C70}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ECA773FF-F5A4-4E2F-8756-28D62F592C70}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ECA773FF-F5A4-4E2F-8756-28D62F592C70}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ECA773FF-F5A4-4E2F-8756-28D62F592C70}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
