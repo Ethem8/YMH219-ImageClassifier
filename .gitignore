@@ -1,0 +1,32 @@
+# Visual Studio / .NET derleme çıktıları
+bin/
+obj/
+.vs/
+Debug/
+Release/
+x64/
+x86/
+publish/
+
+# Kullanıcıya özel dosyalar
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.rsuser
+
+# Rider / VS Code
+.idea/
+.vscode/
+
+# Uygulamanın ürettiği çıktılar
+tahminler_*.csv
+*.log
+
+# İşletim sistemi dosyaları
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Veri seti depoda data/digits.zip olarak tutulur, klasör ilk eğitimde açılır
+data/digits/
